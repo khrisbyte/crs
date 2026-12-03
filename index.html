@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRS | Construcciones, Remodelaciones y Servicios</title>
+    <link rel="icon" type="image/png" href="img/logo-crs.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <div class="container nav-content">
+            <a href="#" class="brand">
+                <div class="logo-box">
+                    <img src="img/logo-crs.png" alt="CRS Logo">
+                </div>
+                <div class="brand-text">
+                    <strong>CRS</strong>
+                    <span>Construcciones, remodelaciones y servicios</span>
+                </div>
+            </a>
+            <nav class="nav-links">
+                <a href="#servicios">Servicios</a>
+                <a href="#proyectos">Proyectos</a>
+                <a href="#cotizar">Cotizar</a>
+            </nav>
+            <a href="https://wa.me/528120316901?" target="_blank" class="btn-gold">
+                <i class="fab fa-whatsapp"></i> Cotizar Ahora
+            </a>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <img src="img/hero-fachada.jpg" alt="Fachada CRS" class="hero-bg">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <span class="badge">Monterrey y Área Metropolitana</span>
+            <h1>Especialistas en <span>Lambrín, Deck, Plafones</span> y Remodelación.</h1>
+            <p>Transformamos propiedades residenciales y comerciales con acabados arquitectónicos de alta durabilidad, muros, plafones y obra en general.</p>
+            <div class="hero-btns">
+                <a href="#cotizar" class="btn-gold">Solicitar Presupuesto <i class="fas fa-arrow-right"></i></a>
+                <a href="#proyectos" class="btn-outline"><i class="fas fa-images"></i> Ver Obras Realizadas</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestras Especialidades</h2>
+                <p>Acabados de alta calidad diseñados para resistir el clima de Nuevo León.</p>
+            </div>
+            <div class="grid-3">
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-layer-group"></i></div>
+                    <h3>Instalación de Lambrín y Deck</h3>
+                    <p>Revestimiento de fachadas, terrazas, áreas de alberca y muros decorativos con materiales de primera calidad y fijación limpia.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-border-all"></i></div>
+                    <h3>Instalación de Plafón y Muros</h3>
+                    <p>Diseño y montaje de plafones arquitectónicos en techos, volados y cocheras, así como construcción y división de muros.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-hard-hat"></i></div>
+                    <h3>Construcciones y Remodelaciones</h3>
+                    <p>Ampliaciones residenciales y comerciales, estructuras metálicas y servicios generales de obra con acabados garantizados.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" style="background: rgba(255,255,255,0.02); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+        <div class="container">
+            <div class="section-header">
+                <h2>Obras Recientes</h2>
+                <p>Haz clic en cualquier fotografía para ampliar los detalles de nuestros trabajos.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="photo-card" onclick="openModal('img/hero-fachada.jpg')">
+                    <img src="img/hero-fachada.jpg" alt="Fachada con lambrín">
+                    <div class="photo-info">
+                        <span>Fachadas</span>
+                        <h4>Instalación de Lambrín Exterior</h4>
+                    </div>
+                </div>
+                <div class="photo-card" onclick="openModal('img/proyecto-plafon.jpg')">
+                    <img src="img/proyecto-plafon.jpg" alt="Plafón exterior">
+                    <div class="photo-info">
+                        <span>Plafones</span>
+                        <h4>Plafón Arquitectónico en Volado</h4>
+                    </div>
+                </div>
+                <div class="photo-card" onclick="openModal('img/proyecto-balcon.jpg')">
+                    <img src="img/proyecto-balcon.jpg" alt="Muros y plafón">
+                    <div class="photo-info">
+                        <span>Remodelación</span>
+                        <h4>Acabados en Terraza y Muros</h4>
+                    </div>
+                </div>
+                <div class="photo-card" onclick="openModal('img/proceso-pergola.jpg')">
+                    <img src="img/proceso-pergola.jpg" alt="Estructura en terraza">
+                    <div class="photo-info">
+                        <span>Construcción</span>
+                        <h4>Estructura Metálica en Terraza</h4>
+                    </div>
+                </div>
+                <div class="photo-card" onclick="openModal('img/proceso-fachada.jpg')">
+                    <img src="img/proceso-fachada.jpg" alt="Instalación en fachada">
+                    <div class="photo-info">
+                        <span>En Obra</span>
+                        <h4>Montaje en Fachada Principal</h4>
+                    </div>
+                </div>
+                <div class="photo-card" onclick="openModal('img/proyecto-vertical.jpg')">
+                    <img src="img/proyecto-vertical.jpg" alt="Detalle de lambrín">
+                    <div class="photo-info">
+                        <span>Acabados</span>
+                        <h4>Revestimiento de Precisión</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COTIZADOR -->
+    <section id="cotizar">
+        <div class="container">
+            <div class="quote-box">
+                <div>
+                    <span class="badge">Contacto Directo</span>
+                    <h2 style="font-size: 32px; margin-bottom: 14px;">Cotiza tu proyecto en 1 minuto</h2>
+                    <p style="color: var(--text-muted); margin-bottom: 20px;">
+                        Selecciona el tipo de trabajo y tu ubicación. Te conectaremos directo por WhatsApp con los datos listos para agendar visita o enviarte presupuesto.
+                    </p>
+                    <p style="font-size: 14px; font-weight: 600;">
+                        <i class="fas fa-map-marker-alt" style="color: var(--gold); margin-right: 8px;"></i>
+                        Servicio en todo Monterrey y Área Metropolitana.
+                    </p>
+                </div>
+
+                <form class="quote-form" onsubmit="enviarWhatsApp(event)">
+                    <div class="form-group">
+                        <label>¿Qué servicio necesitas?</label>
+                        <select id="servicioSelect">
+                            <option value="Instalación de Lambrín / Deck">Instalación de Lambrín / Deck</option>
+                            <option value="Instalación de Plafón y Muros">Instalación de Plafón y Muros</option>
+                            <option value="Construcción o Remodelación">Construcción o Remodelación</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Municipio o Colonia</label>
+                        <input type="text" id="zonaInput" placeholder="Ej. Monterrey, Santa Catarina, San Pedro..." required>
+                    </div>
+                    <div class="form-group">
+                        <label>Medidas aproximadas (Opcional)</label>
+                        <input type="text" id="medidasInput" placeholder="Ej. 15 m² o 4x3 metros">
+                    </div>
+                    <button type="submit" class="btn-whatsapp">
+                        <i class="fab fa-whatsapp" style="font-size: 20px;"></i> Enviar Solicitud por WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p style="color: white; font-weight: 700; margin-bottom: 4px;">CRS — Construcciones, remodelaciones y servicios</p>
+            <p>Monterrey y Área Metropolitana, Nuevo León</p>
+            <p style="margin-top: 16px; font-size: 11px; opacity: 0.6;">Desarrollado por Khrisbyte</p>
+        </div>
+    </footer>
+
+    <!-- BOTÓN FLOTANTE -->
+    <a href="https://wa.me/528120316901?" target="_blank" class="float-wa">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- LIGHTBOX -->
+    <div id="imgModal" class="modal" onclick="this.classList.remove('open')">
+        <img id="modalImg" src="img/logo-crs.png" alt="Vista previa">
+    </div>
+
+    <script>
+        function openModal(src) {
+            document.getElementById('modalImg').src = src;
+            document.getElementById('imgModal').classList.add('open');
+        }
+
+        function enviarWhatsApp(e) {
+            e.preventDefault();
+            const telefono = "5218120316901"; 
+            const servicio = document.getElementById('servicioSelect').value;
+            const zona = document.getElementById('zonaInput').value;
+            const medidas = document.getElementById('medidasInput').value || "Por definir en visita";
+            
+            const mensaje = `Hola CRS, me gustaría solicitar una cotización:\n• *Servicio:* ${servicio}\n• *Ubicación:* ${zona}\n• *Medidas aprox:* ${medidas}`;
+            window.open(`https://wa.me/5218120316901?text=${encodeURIComponent(mensaje)}`, '_blank');
+        }
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>
